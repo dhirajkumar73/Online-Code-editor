@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Code Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="top-bar">
+            <div class="top-brand">
+                <div class="badge"><span class="badge-icon">💻</span>Code Lab</div>
+                <div>
+                    <h1>Interactive Code Lab</h1>
+                    <p>Write HTML, CSS, and JavaScript and watch the live preview update.</p>
+                </div>
+            </div>
+            <div class="top-actions">
+                <button id="autoRun" type="button" class="toggle-btn active"><span class="button-icon">⚡</span>Live Run: ON</button>
+                <button id="themeToggle" type="button" class="toggle-btn"><span class="button-icon">🌗</span>Switch Theme</button>
+                <button id="reset" type="button" class="secondary-btn"><span class="button-icon">🔄</span>Reset Code</button>
+            </div>
+        </div>
+
+        <div class="code-editor-container">
+            <div class="code-editor html-editor">
+                <div class="head-editor">
+                    <div class="left-head">
+                        <img src="html.png" alt="HTML icon" width="30px">
+                        <span>HTML</span>
+                    </div>
+                    <div class="right-head">
+                        <img class="copy copy-html" src="copy.svg" alt="Copy HTML">
+                    </div>
+                </div>
+                <textarea class="html-input" spellcheck="false"></textarea>
+            </div>
+            <div class="code-editor css-editor">
+                <div class="head-editor">
+                    <div class="left-head">
+                        <img src="css.png" alt="CSS icon" width="30px">
+                        <span>CSS</span>
+                    </div>
+                    <div class="right-head">
+                        <img class="copy copy-css" src="copy.svg" alt="Copy CSS">
+                    </div>
+                </div>
+                <textarea class="css-input" spellcheck="false"></textarea>
+            </div>
+            <div class="code-editor js-editor">
+                <div class="head-editor">
+                    <div class="left-head">
+                        <img src="js.png" alt="JS icon" width="30px">
+                        <span>JS</span>
+                    </div>
+                    <div class="right-head">
+                        <img class="copy copy-js" src="copy.svg" alt="Copy JS">
+                    </div>
+                </div>
+                <textarea class="js-input" spellcheck="false"></textarea>
+            </div>
+        </div>
+
+        <div class="output-container">
+            <div class="output-head">
+                <span class="output-title"><span class="section-icon">✨</span>OUTPUT</span>
+                <div class="output-controls">
+                    <button id="save" type="button"><span class="button-icon">💾</span>Save & Run</button>
+                    <button id="clear" type="button"><span class="button-icon">🧽</span>Clear</button>
+                    <button id="full" type="button"><span class="button-icon">⛶</span>Toggle Full</button>
+                </div>
+            </div>
+            <iframe id="output" sandbox="allow-scripts"></iframe>
+        </div>
+
+        <div class="toast hidden" id="toast"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
